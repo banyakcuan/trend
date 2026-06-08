@@ -1,0 +1,13 @@
+{
+  "functions": {
+    "app/api/combined/route.js": {
+      "maxDuration": 60
+    },
+    "app/api/streak/route.js": {
+      "maxDuration": 60
+    },
+    "app/api/funding/route.js": {
+      "maxDuration": 60
+    }
+  }
+}

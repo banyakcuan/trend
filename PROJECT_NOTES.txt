@@ -1,0 +1,10 @@
+Logika yang di-port:
+- Streak memakai candle close saja: candle terakhir dibuang, sama seperti df.iloc[:-1] di bot Python.
+- Streak: low > SMA(MA_LEN)
+- Grow: (last close - open candle pertama streak) / open candle pertama streak * 100
+- Break%: close candle sekarang > high candle sebelumnya, dihitung dalam streak
+- Ranking: grow desc, breakPct desc, streak desc, price desc
+- Funding: premiumIndex + ticker24
+- Trend funding: MA30 5m, 10 candle terakhir, sama konsep bot funding
+
+Revisi 3: scan all pair, TV tools enabled, symbol/price compact, grid none, solid black.
